@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+        }
+        #contenedor {
+            /*display:flex=sus hijos se colocan horizontalmente*/
+            display: flex;
+            /*justify-content = alineacion horizontal 
+            flex-start:izquierda;
+            center:centrado
+            flex-end: derecha
+            space-around: reparte el espacion entre los hijos y le borde
+            space-between: reparte el espacio SOLO entre los hijo*/
+            justify-content:space-between ;
+            height: 300px;
+            border: 2px solid blue;
+            background-color: aqua;
+            /*align-items: como alineacion vertical
+            center: se centra vericalmente
+            flex-start: arriba
+            flex-end: abajo
+            strech: ocupa todo el alto del contenedor*/
+            align-items: stretch;
+            /*flex-wrap: el Wrap permite romperse en lineas*/
+            flex-wrap: wrap;
+        }
+
+        .hijo {
+             background-color: pink;
+             border: 2px solid red;
+            
+        }
+
+        #h1 {
+            width: 100%;
+        }
+
+        #h2,#h3 {
+            width: 50%;
+        }
+
+        header {
+           display: flex;
+           height: 200px;
+           justify-content: center;
+           align-items: center;
+           background-image: url(https://www.madridlicencias.com/blog/wp-content/uploads/Licencia-apertura-taller.jpg);
+           background-size: cover;
+        }
+
+        nav {
+            background-color: brown;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            text-shadow: 3px 3px 3px black;
+        }
+
+        nav a:hover {
+            font-weight: bold;
+            color: yellow;
+        }
+
+        nav a:active {
+            font-weight: bold;
+            color: green;
+        }
+
+     #contenedor-quienes-somos {
+        display: flex;
+        border: 2px solid red;
+        justify-content: space-around;
+     }
+
+     #texto-quienes-somos, #imagen-quienes-somos {
+        width: 40%;
+     }
+
+     #texto-quienes-somos {
+        padding: 5px;
+     }
+     .titulo {
+        text-align: center;
+        text-shadow: 3px 3px 3px brown;
+        font-family: Arial, Helvetica, sans-serif;
+        color: burlywood;
+        size: 2em;
+        padding: 10px;
+     }
+
+     /* contenedor nuestros clientes */
+     #nuestros-clientes {
+        background-color: antiquewhite;
+     }
+
+     section {
+        padding: 10px;
+     }
+
+     #contenedor-nuestros-clientes {
+        display: flex;
+        border: 2px solid blue;
+        justify-content: space-around;
+
+     }
+
+     .cliente img {
+         width: 33%;
+         border-radius: 50%;
+     }
+
+     .cliente {
+        box-shadow: 3px 3px 3px black;
+        width: 25%;
+        background-color: white;
+        border-radius: 5px;
+        text-align: center;
+     }
+
+     .cliente p {
+        font-style: italic;
+     }
+
+     #contenedor-donde-estamos {
+        display: flex;
+     }
+     #texto-donde-estamos {
+        width: 50%;
+     }
+     #contenedor-donde-estamos iframe {
+        width: 50%;
+     }
+
+     footer {
+        display: flex;
+        background-color: lightslategray;
+        padding: 30px;
+        justify-content: space-around;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+     }
+
+     footer div {
+        width: 30%;
+     }
+
+     footer div h2 {
+        text-align: center;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+     }
+
+     footer a {
+        text-decoration: none;
+     }
+
+     #nuestros-servicios {
+        background-color: antiquewhite;
+        display: flex;
+     }
+    
+     #contenedor-nuestros-servicios {
+        border: 2px solid green;
+        padding: 10px;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        display: flex;
+     }
+
+     .servicio {
+        width: 30%;
+        border: 2px solid blue;
+        text-align: center;  
+     }
+
+     .servicio img {
+        width: 50%;
+     }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Talleres BOSCO</h1>
+    </header>
+    <nav>
+        <a class="item-menu" href="#">
+            Quienes somos
+        </a>
+
+        <a class="item-menu" href="#">
+            Donde estamos
+        </a>
+
+        <a class="item-menu" hred="#">
+            Que hacemos
+        </a>
+
+         <a class="item-menu" hred="#">
+            Contacto
+        </a>
+    </nav>
+    <!-- Seccion quienes somos -->
+    <section id="quienes-somos">
+        <h1 class="titulo">
+            quienes somos
+        </h1>
+        <div id="contenedor-quienes-somos">
+            <p id="texto-quienes-somos">somos na empresa de Alzacar fundada en 1995 Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis ducimus illum deleniti, magnam ex ut, dignissimos harum omnis odit voluptatem commodi corrupti praesentium placeat quam doloribus dolor, libero sunt expedita.</p>
+            <img id="imagen-quienes-somos" src="https://www.shutterstock.com/image-photo/front-view-standing-holding-tool-260nw-2605456113.jpg" alt="">
+        </div>
+    </section>
+    <!--Seccion nuestros clientes-->
+    <section id="nuestros-clientes">
+        <h1 class="titulo">
+            Nuestros Clientes
+        </h1>
+
+        <div id="contenedor-nuestros-clientes">
+            <div class="cliente">
+                <img src="images/blog-employee-personas.jpg" alt="">
+                <p>Sonlos mejores y mas baratos</p>
+            </div>
+
+            <div class="cliente">
+                <img src="images/blog-employee-personas.jpg" alt="">
+                <p>Sonlos mejores y mas baratos</p>
+            </div>
+
+            <div class="cliente">
+                <img src="images/blog-employee-personas.jpg" alt="">
+                <p>Sonlos mejores y mas baratos</p>
+            </div>
+           
+        </div>
+    </section>
+
+    <!--Seccion donde estamos-->
+    <section id="donde-estamos">
+        <h1 class="titulo">
+            Donde estamos
+        </h1>
+
+        <div id="contenedor-donde-estamos">
+            <div id="texto-donde-estamos">
+              <p>estamos en Avenida de los institutos</p>
+              <p>13600 Alcazar de san juan</p>
+              <p>Ciudad real (españa)</p>
+            </div>
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6166.884767562145!2d-3.2244833252010494!3d39.3914965716228!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd69af036cec6af9%3A0x3cb32e283081ecee!2sIES%20Juan%20Bosco!5e0!3m2!1ses!2ses!4v1765540512623!5m2!1ses!2ses" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+<!--Seccion nuestros servicios-->
+<section class="nuestros-servicios">
+    <h1 class="titulo">
+        Nuestros servicios
+    </h1>
+
+    <div id="contenedor-nuestros-servicios">
+        <div class="servicio">
+         <p>Equilibrado de Ruedas</p>
+         <img src="https://www.llantacars.com/wp-content/uploads/2019/03/llantacars-2019-11-800x823.jpg" alt="">
+         </div>
+        
+         <div class="servicio">
+         <p>Chapa de pintura</p>
+         <img src="https://www.llantacars.com/wp-content/uploads/2019/03/llantacars-2019-11-800x823.jpg" alt="">
+         </div>
+
+         <div class="servicio">
+         <p>Repuestos</p>
+         <img src="https://www.llantacars.com/wp-content/uploads/2019/03/llantacars-2019-11-800x823.jpg" alt="">
+         </div>
+
+        <div class="servicio">
+         <p>Aceite</p>
+         <img src="https://www.llantacars.com/wp-content/uploads/2019/03/llantacars-2019-11-800x823.jpg" alt="">
+         </div>
+
+         <div class="servicio">
+         <p>Centralitas</p>
+         <img src="https://www.llantacars.com/wp-content/uploads/2019/03/llantacars-2019-11-800x823.jpg" alt="">
+         </div>
+
+         <div class="servicio">
+         <p>Equipo</p>
+         <img src="https://www.llantacars.com/wp-content/uploads/2019/03/llantacars-2019-11-800x823.jpg" alt="">
+         </div>
+
+    </div>
+</section>
+    <footer>
+        <div id="redes-sociales">
+            <h2>Redes Sociales</h2>
+            <ul>
+                <li><a href="http://www.facebook.com/talleresbosco">Facebook</a></li>
+                <li><a href="http://www.twitter.com/talleresbosco">X (twiter)</a></li>
+                <li><a href="http://www.instagram.com/talleresbosco">Instagram</a></li>
+            </ul>
+        </div>
+
+        <div id="contacto">
+            <h2>Contacto</h2>
+            <p>
+            <a href="tel:325-55658-656498">325-55658-656498</a>
+            </p>
+
+            <p>
+            <a href="mailto:talleresbosco@gmail.com">email: talleresbosco@gmail.com</a>
+            </p>
+
+            <p>
+                direccion: Avda.Los Institutos s/n
+            </p>
+        </div>
+
+        <div>
+            <h2>Aviso Legal</h2>
+            <p>Todo el contenido esta protegido por copyrigth y es propiedad de talleres bosco<p>
+        </div>
+    </footer>
+   
+</body>
+</html>
