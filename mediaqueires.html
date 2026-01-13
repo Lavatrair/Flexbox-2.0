@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 1. el color para movil va a ser aquamarine */
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: aquamarine;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 300px;
+            background-size: cover;
+            background-position: center center;
+            background-image: url(images/taller.jpg);
+        }
+
+        header h1 {
+            color: orange;
+            text-shadow: 3px 3px 3px black;
+        }
+
+        nav {
+            background-color: blue;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            border-bottom: 2px solid white;
+            padding: 10px;
+            font-size: 2em;
+        }
+
+        nav a:hover {
+            background-color: aqua;
+            color: brown;
+        }
+
+        #contenedor-quienes-somos p {
+            font-size: 3em;
+        }
+
+        
+/* 2. para dispositivos de mas de 768px el color de fondo es verde */
+        @media (min-width:768px) {
+            body {
+            background-color: green;
+        }
+        header {
+            background-image: url(images/taller2.jpg);
+        }
+        nav {
+            display: flex;
+        }
+
+        nav a {
+            display: inline;
+            border-bottom: none;
+        }
+
+        #contenedor-quienes-somos {
+            display: flex;
+            justify-content: space-around;
+        }
+            
+        #contenedor-quienes-somos img {
+            width: 45%;
+        }
+
+        #contenedor-quienes-somos p {
+            width: 45%;
+        }
+   }
+/* 3. para dispositivos de mas de 1000px el color de fondo es amarillo*/
+   @media (min-width:1000px) {
+            body {
+            background-color: yellow;
+        }
+   }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tallers bosco</h1>
+    </header>
+    <nav>
+        <a href="#quienes">Quienes somos</a>
+        <a href="#donde-estamos">Donde estamos</a>
+        <a href="#nuestros-clientes">Nuestros clientes</a>
+    </nav>
+    <section id="quienes-somos">
+        <h1 class="titulo">
+            Quienes somos
+        </h1>
+        <div id="contenedor-quienes-somos">
+             <img src="images/1000_F_58000733_IZINx21ai6X6FbEdNkzc3qUDW9AvC4oK.jpg" alt="">
+             <p>Somos una empresa joven y dinamica Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro corporis eum libero nobis sunt placeat ducimus doloremque error a dolorem, at quod esse autem quas laborum minima ut provident et?</p>
+        </div>
+    </section>
+    <h1>Media Queries</h1>
+</body>
+</html>
