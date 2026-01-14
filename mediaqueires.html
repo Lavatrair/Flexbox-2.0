@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <script src="https://kit.fontawesome.com/c3a1ff3a5d.js" crossorigin="anonymous"></script>
     <style>
         /* 1. el color para movil va a ser aquamarine */
         * {
@@ -53,6 +54,30 @@
             font-size: 3em;
         }
 
+        #nuestros-servicios {
+            background-color: white;
+        }
+
+        .servicio {
+            color: blue;
+            text-align: center;
+            border: 2px solid blue;
+            border-radius:10px;
+            font-size: 4em;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .servicio:hover {
+            opacity:0.5;
+        }
+
+        .titulo {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 2em;
+            padding: 10px;
+        }
         
 /* 2. para dispositivos de mas de 768px el color de fondo es verde */
         @media (min-width:768px) {
@@ -83,6 +108,16 @@
         #contenedor-quienes-somos p {
             width: 45%;
         }
+
+        #contenedor-nuestros-servicios {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around
+        }
+
+        .servicio {
+            width: 45%
+        }
    }
 /* 3. para dispositivos de mas de 1000px el color de fondo es amarillo*/
    @media (min-width:1000px) {
@@ -109,6 +144,34 @@
              <img src="images/1000_F_58000733_IZINx21ai6X6FbEdNkzc3qUDW9AvC4oK.jpg" alt="">
              <p>Somos una empresa joven y dinamica Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro corporis eum libero nobis sunt placeat ducimus doloremque error a dolorem, at quod esse autem quas laborum minima ut provident et?</p>
         </div>
+    </section>
+
+    <section id="nuestros-servicios">
+        <h1 class="titulo">
+            Nuestros servicios 
+        </h1>
+        <div id="contenedor-nuestros-servicios">
+            <div class="servicio">
+            <i class="fa-solid fa-bolt"></i>
+            <p>Servicio tecnico</p>
+         </div>
+
+         <div class="servicio">
+            <i class="fa-solid fa-shield-halved"></i>
+            <p>Servicio a domicilio</p>
+         </div>
+
+         <div class="servicio">
+            <i class="fa-solid fa-car"></i>
+            <p>Vehiculo de sustitucion</p>
+         </div>
+
+         <div class="servicio">
+            <i class="fa-solid fa-info"></i>
+            <p>Informacion</p>
+         </div>
+        </div>
+         
     </section>
     <h1>Media Queries</h1>
 </body>
